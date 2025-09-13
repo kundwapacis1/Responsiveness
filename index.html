@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design Practice</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <!--Header-->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Responsive <span>Design</span></div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#"><i class="fa fa-home"></i>HOME</a></li>
+                    <li><a href="#"><i class="fas fa-info-circle"></i>About</a></li>
+                    <li><a href="#"><i class="fas fa-th"></i>Features</a></li>
+                    <li><a href="#"><i class="fas fa-code"></i>Principles</a></li>
+                    <li><a href="#"><i class="fas fa-phone"></i>Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!--Hero section-->
+     <section class="hero">
+        <div class="container">
+            <h1>Master Responsive Web Design</h1>
+            <p>Learn how to create websites that look on all
+                 devices with HTML and CSS only</p>
+                 <a href="#" class="btn">Get Started</a>
+        </div>
+     </section>
+     <!--Features Section-->
+     <section class="features">
+         <div class="container">
+            <h2>Key Features of Responsive Design</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Fluid Layouts</h3>
+                    <p>Create layouts that adapt to any screen size
+                        using relative units like percentages instead of fixed pixels.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Media Queries</h3>
+                    <p>Apply different styles based on device
+                        characteristcs using CSS media queries.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Flexible Images</h3>
+                    <p>Ensure images scale appropriately to fit their
+                        containers without breaking layout.
+                    </p>
+                </div>
+            </div>
+         </div>
+     </section>
+     <!--principles Section-->
+     <section class="principles">
+        <div class="container">
+            <h2 class="section-title">Core Principles</h2>
+            <div class="principals-grid">
+                <div class="principle">
+                    <div class="principa-img">Mobile First</div>
+                    <div class="principle-content">
+                        <h3>Mobile-First Approach</h3>
+                        <p>Design for the smallest screens
+                         first then progressively enhance the experience for larger screens. </p>
+                    </div>
+                </div>
+                <div class="principle">
+                    <div class="principle-img">Flexible Grid</div>
+                    <div class="principle-content">
+                        <h3>Flexible Grid System</h3>
+                        <p>Use CSS Grid and Flexbox to create fluid
+                            layouts that adapt to differrent screen sizes.
+                        </p>
+                    </div>
+                    <div class="principle">
+                        <div class="principle-img">Breakpoints</div>
+                        <div class="principal-content">
+                            <h3>Strategic Breakpoints</h3>
+                            <p>Define breakpoints where your 
+                                layout needs to change based on content, not specific devices.</p>
+                        </div>
+                </div>
+                </div>
+            </div>
+        </div>
+     </section>
+     <!--Practice Section-->
+     <section class="practice">
+        <div class="container">
+            <h2 class="section-title">Practice Layouts</h2>
+            <p>Resize your browser window to see how these
+             elements Respond to different screen sizes:</p>
+             <div class="viewport-toggle">
+                <button class="viewport-btn active" data-width="100%">Desktop</button>
+                <button class="viewport-btn" data-width="768px">Tablet</button>
+                <button class="viewport-btn" data-width="375px">Mobile</button>
+             </div>
+             <div class="device-container">
+                <div class="device" id="viewport-preview">
+                    <iframe src="about:blank" id="preview-frame"></iframe>
+                </div>
+             </div>
+             <div class="practice-grid">
+                <div class="practice-item">
+                    <i class="fas fa-columns fa-2x"></i>
+                    <h3>Grid System</h3>
+                </div>
+                <div class="practice-item">
+                    <i class="fas fa-th-large fa-2x"></i>
+                    <h3>Flexbox</h3>
+                </div>
+                <div class="practice-item">
+                    <i class="fas fa-font fa-2x"></i>
+                    <h3>Typograph</h3>
+                </div>
+             </div>
+        </div>
+     </section>
+</body>
+</html>
